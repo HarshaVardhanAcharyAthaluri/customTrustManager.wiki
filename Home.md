@@ -1,0 +1,1 @@
+We can connect sql with jdbc by using custome ssl
